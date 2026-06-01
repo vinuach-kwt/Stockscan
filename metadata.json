@@ -1,0 +1,6 @@
+{
+  "name": "Indian Stock Market Predictor & Scanner",
+  "description": "NSE & BSE prediction engine and opportunity scanner with technical indicators, global market updates, and AI market analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
